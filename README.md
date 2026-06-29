@@ -3,9 +3,14 @@
 Galaxy Game Store es una plataforma moderna de tienda de videojuegos desarrollada con tecnologías web actuales, enfocada en ofrecer una experiencia rápida, atractiva y responsiva para la exploración de distintos títulos de videojuegos.
 
 Este proyecto simula una tienda digital de juegos con una interfaz moderna tipo “gaming store”, donde los usuarios pueden visualizar diferentes títulos, ver detalles, imágenes y explorar contenido de manera fluida.
+Fotos
+<img width="1256" height="931" alt="image" src="https://github.com/user-attachments/assets/c3f4a9b5-46db-4639-b31a-9070ff55a577" />
+
 
 <img width="1867" height="895" alt="image" src="https://github.com/user-attachments/assets/c2df171a-fbca-402d-bb19-857286f98614" />
 
+
+<img width="1857" height="906" alt="image" src="https://github.com/user-attachments/assets/fd10a9e1-0306-44d0-9e9e-72c13219d843" />
 
 🚀 Tecnologías utilizadas
 
